@@ -120,6 +120,6 @@ class MainActivity : BaseActivity() {
             }
         }
         val b = SysInfo.battery(this)
-        battery.set(b.level, "${b.level}% • ${b.status} • %.1f°C".format(b.temp))
+        battery.set(b.level, "${b.level}% • ${b.status} • " + "%.1f°C".format(b.temp))
     }
 }
